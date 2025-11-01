@@ -1,4 +1,4 @@
-# Collaborative Task Tracking System
+# Collaborative Task Tracking System.
 
 A comprehensive RESTful API for managing tasks, teams, and collaboration features with JWT authentication, real-time notifications, and AI-powered task generation.
 
